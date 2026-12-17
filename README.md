@@ -6,7 +6,7 @@ PyTorch-RAG is a Retrieval-Augmented Generation (RAG) system designed to make Py
 ## Features
 - Scrapes official PyTorch documentation (neural network modules by default)
 - Chunks and embeds docs for efficient retrieval
-- Uses a code-focused language model to answer questions
+- Uses an instruction-tuned language model to answer questions
 - Fast GPU inference support
 - Easy to extend to other PyTorch modules
 
@@ -38,8 +38,9 @@ PyTorch-RAG is a Retrieval-Augmented Generation (RAG) system designed to make Py
    ```
 4. **Ask questions:**
    ```
-   python src/rag.py
+   python src/rag.py "How do I use torch.nn.Linear?"
    ```
+   Run `python src/rag.py` without an argument to enter a question interactively.
 
 ## Customization
 - To scrape more modules, edit `navigation_pages` in `src/scraper.py`.
